@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EYT Detayları Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 EYT Detayları Sistemi</h1>
+            <p class="subtitle">Emeklilikte Yaşa Takılanlar Analizi</p>
+        </header>
+
+        
+        <div class="kurallar-panel">
+            <h2>📖 EYT Kriterleri</h2>
+            <div class="kural-grid">
+                <div class="kural-kart">
+                    <div class="kural-icon">📅</div>
+                    <h3>Giriş Yılı</h3>
+                    <p>1999 veya öncesi</p>
+                </div>
+                <div class="kural-kart">
+                    <div class="kural-icon">📊</div>
+                    <h3>Sigorta Yılı</h3>
+                    <p>Kadın: 20 yıl<br>Erkek: 25 yıl</p>
+                </div>
+                <div class="kural-kart">
+                    <div class="kural-icon">📝</div>
+                    <h3>Prim Günü</h3>
+                    <p>Minimum 5000 gün</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="istatistik-panel">
+            <div class="istatistik-kart">
+                <div class="istatistik-icon">👥</div>
+                <div class="istatistik-baslik">Toplam Çalışan</div>
+                <div class="istatistik-sayi" id="toplam-calisan">0</div>
+            </div>
+            <div class="istatistik-kart eyt-kart">
+                <div class="istatistik-icon">🎉</div>
+                <div class="istatistik-baslik">EYT Kapsamında</div>
+                <div class="istatistik-sayi" id="eyt-sayisi">0</div>
+            </div>
+            <div class="istatistik-kart aktif-kart">
+                <div class="istatistik-icon">💼</div>
+                <div class="istatistik-baslik">Aktif Çalışan</div>
+                <div class="istatistik-sayi" id="aktif-sayisi">0</div>
+            </div>
+            <div class="istatistik-kart maas-kart">
+                <div class="istatistik-icon">💰</div>
+                <div class="istatistik-baslik">Maaş Gideri</div>
+                <div class="istatistik-sayi" id="maas-gideri">0</div>
+                <div class="istatistik-birim">₺</div>
+            </div>
+        </div>
+
+        <div class="ekle-panel">
+            <h2>➕ Çalışan Ekle</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Ad Soyad:</label>
+                    <input type="text" id="ad-input" placeholder="Örn: Ahmet Yılmaz">
+                </div>
+                <div class="form-group">
+                    <label>Cinsiyet:</label>
+                    <select id="cinsiyet-input">
+                        <option value="Erkek">Erkek</option>
+                        <option value="Kadın">Kadın</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Giriş Yılı:</label>
+                    <input type="number" id="giris-yili-input" placeholder="Örn: 1998" min="1980" max="2025">
+                </div>
+                <div class="form-group">
+                    <label>Sigorta Yılı:</label>
+                    <input type="number" id="sigorta-yili-input" placeholder="Örn: 25" min="0" max="50">
+                </div>
+                <div class="form-group">
+                    <label>Prim Günü:</label>
+                    <input type="number" id="prim-gun-input" placeholder="Örn: 5400" min="0">
+                </div>
+                <div class="form-group">
+                    <label>Maaş (₺):</label>
+                    <input type="number" id="maas-input" placeholder="Örn: 45000" min="0">
+                </div>
+            </div>
+            <div class="button-group">
+                <button onclick="calisanEkle()" class="ekle-btn">Çalışan Ekle</button>
+                <button onclick="ornekCalisanEkle()" class="ornek-btn">🎲 5 Örnek Çalışan Ekle</button>
+            </div>
+        </div>
+
+    
+        <div class="grafik-panel">
+            <h2>📊 Dağılım Grafiği</h2>
+            <div class="grafik-container">
+                <div class="grafik-item">
+                    <div class="grafik-label">EYT Kapsamında</div>
+                    <div class="grafik-bar-container">
+                        <div id="eyt-bar" class="grafik-bar eyt-bar">
+                            <span id="eyt-yuzde">0%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grafik-item">
+                    <div class="grafik-label">Aktif Çalışan</div>
+                    <div class="grafik-bar-container">
+                        <div id="aktif-bar" class="grafik-bar aktif-bar">
+                            <span id="aktif-yuzde">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="liste-panel">
+            <h2>📋 Çalışan Listesi</h2>
+            <div id="calisan-listesi" class="calisan-listesi">
+                <p class="bos-mesaj">Henüz çalışan eklenmedi</p>
+            </div>
+        </div>
+
+    
+        <div id="sonuc-panel" class="sonuc-panel" style="display: none;">
+            <div id="eyt-liste" class="liste-container"></div>
+            <div id="aktif-liste" class="liste-container"></div>
+        </div>
+
+        
+        <button onclick="sifirla()" class="sifirla-btn">🔄 Sıfırla</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

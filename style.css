@@ -1,0 +1,462 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+
+.kurallar-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.kurallar-panel h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.kural-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.kural-kart {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.kural-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.kural-kart h3 {
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.kural-kart p {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+
+.istatistik-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.istatistik-kart {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.eyt-kart {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+}
+
+.aktif-kart {
+    background: linear-gradient(135deg, #007bff 0%, #6610f2 100%);
+    color: white;
+}
+
+.maas-kart {
+    background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+    color: white;
+}
+
+.istatistik-icon {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.istatistik-baslik {
+    font-size: 1em;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.eyt-kart .istatistik-baslik,
+.aktif-kart .istatistik-baslik,
+.maas-kart .istatistik-baslik {
+    opacity: 1;
+}
+
+.istatistik-sayi {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.eyt-kart .istatistik-sayi,
+.aktif-kart .istatistik-sayi,
+.maas-kart .istatistik-sayi {
+    color: white;
+}
+
+.istatistik-birim {
+    font-size: 1.2em;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+.ekle-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ekle-panel h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.ekle-btn, .ornek-btn, .sifirla-btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ekle-btn {
+    flex: 1;
+    background: #667eea;
+    color: white;
+}
+
+.ekle-btn:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+}
+
+.ornek-btn {
+    flex: 1;
+    background: #28a745;
+    color: white;
+}
+
+.ornek-btn:hover {
+    background: #218838;
+}
+
+.sifirla-btn {
+    width: 100%;
+    background: #dc3545;
+    color: white;
+}
+
+.sifirla-btn:hover {
+    background: #c82333;
+}
+
+
+.grafik-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.grafik-panel h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.grafik-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grafik-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.grafik-label {
+    min-width: 150px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grafik-bar-container {
+    flex: 1;
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.grafik-bar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    transition: width 0.5s ease;
+    min-width: 50px;
+}
+
+.eyt-bar {
+    background: linear-gradient(90deg, #28a745 0%, #20c997 100%);
+}
+
+.aktif-bar {
+    background: linear-gradient(90deg, #007bff 0%, #6610f2 100%);
+}
+
+
+.liste-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.liste-panel h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.calisan-listesi {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.bos-mesaj {
+    text-align: center;
+    color: #999;
+    padding: 40px;
+}
+
+.calisan-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    border-left: 5px solid #667eea;
+    transition: all 0.3s;
+}
+
+.calisan-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.calisan-bilgi {
+    flex: 1;
+}
+
+.calisan-baslik {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.calisan-ad {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #333;
+}
+
+.cinsiyet-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.cinsiyet-badge.erkek {
+    background: #007bff;
+    color: white;
+}
+
+.cinsiyet-badge.kadin {
+    background: #e83e8c;
+    color: white;
+}
+
+.calisan-detay {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.sil-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.sil-btn:hover {
+    transform: scale(1.2);
+}
+
+
+.sonuc-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.liste-container {
+    margin-bottom: 30px;
+}
+
+.liste-container h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.liste-badge {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.eyt-badge {
+    background: #d4edda;
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+.aktif-badge {
+    background: #d1ecf1;
+    color: #004085;
+    border: 2px solid #007bff;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    .button-group {
+        flex-direction: column;
+    }
+    
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .kural-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .grafik-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .grafik-label {
+        min-width: 100%;
+    }
+    
+    .calisan-detay {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
